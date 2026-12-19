@@ -1,0 +1,93 @@
+{
+  "updated_at": "2026-12-18 15:59:15",
+  "primary_model": "SVM RBF (v2 Optimizado)",
+  "optimal_threshold": 0.36,
+  "rf_threshold": 0.51,
+  "feature_names": [
+    "Geography_Germany",
+    "Geography_Spain",
+    "Gender_Male",
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "Balance_Salary_Ratio",
+    "Products_Per_Tenure",
+    "Is_Zero_Balance"
+  ],
+  "data_audit": {
+    "initial_rows": 10000,
+    "valid_rows": 10000,
+    "duplicates_removed": 0,
+    "nulls_detected": 0
+  },
+  "executive_kpis": {
+    "total_clientes": 10000.0,
+    "clientes_en_riesgo": 2280.0,
+    "prob_media_fuga_pct": 20.84,
+    "capital_en_riesgo_mxn": 4111889715.0,
+    "saldo_promedio_mxn": 1529717.79
+  },
+  "benchmarks": [
+    {
+      "model": "SVM RBF (v1 Baseline)",
+      "version": "v1",
+      "threshold": 0.5,
+      "accuracy": 0.854,
+      "precision": 0.7725,
+      "recall": 0.4005,
+      "f1": 0.5275,
+      "roc_auc": 0.8114,
+      "vn": 1545,
+      "fp": 48,
+      "fn": 244,
+      "vp": 163
+    },
+    {
+      "model": "Logistic Regression (v2)",
+      "version": "v2",
+      "threshold": 0.56,
+      "accuracy": 0.755,
+      "precision": 0.4286,
+      "recall": 0.6118,
+      "f1": 0.504,
+      "roc_auc": 0.7763,
+      "vn": 1261,
+      "fp": 332,
+      "fn": 158,
+      "vp": 249
+    },
+    {
+      "model": "Random Forest (v2)",
+      "version": "v2",
+      "threshold": 0.51,
+      "accuracy": 0.835,
+      "precision": 0.5835,
+      "recall": 0.6609,
+      "f1": 0.6198,
+      "roc_auc": 0.865,
+      "vn": 1401,
+      "fp": 192,
+      "fn": 138,
+      "vp": 269
+    },
+    {
+      "model": "SVM RBF (v2 Optimizado)",
+      "version": "v2",
+      "threshold": 0.36,
+      "accuracy": 0.831,
+      "precision": 0.5768,
+      "recall": 0.6364,
+      "f1": 0.6051,
+      "roc_auc": 0.8494,
+      "vn": 1403,
+      "fp": 190,
+      "fn": 148,
+      "vp": 259
+    }
+  ]
+}

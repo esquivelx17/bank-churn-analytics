@@ -1,0 +1,19 @@
+====================================================================
+BANK CHURN ANALYTICS v2.0 — REPORTE DE EVALUACIÓN COMPARATIVA
+====================================================================
+
+Fecha de generación: 2026-12-18 15:59:15
+Modelo principal:    SVM RBF (v2 Optimizado) (umbral=0.36)
+
+TABLA COMPARATIVA (2,000 clientes de prueba estratificados):
+                   model  threshold  accuracy  precision  recall     f1  roc_auc
+   SVM RBF (v1 Baseline)       0.50     0.854     0.7725  0.4005 0.5275   0.8114
+Logistic Regression (v2)       0.56     0.755     0.4286  0.6118 0.5040   0.7763
+      Random Forest (v2)       0.51     0.835     0.5835  0.6609 0.6198   0.8650
+ SVM RBF (v2 Optimizado)       0.36     0.831     0.5768  0.6364 0.6051   0.8494
+
+MEJORA SVM v1 (Baseline) -> SVM v2 (Optimizado):
+  • Recall Fuga:  40.05% -> 63.64% (+23.59 pts)
+  • F1-Score:     0.5275 -> 0.6051 (+0.0776)
+  • ROC-AUC:      0.8114 -> 0.8494 (+0.0380)
+  • Matriz v2:    VN=1403 | FP=190 | FN=148 | VP=259

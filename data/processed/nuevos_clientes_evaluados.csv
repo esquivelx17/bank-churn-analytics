@@ -1,0 +1,6 @@
+﻿ID_Nuevo,Nombre_Cliente,Pais_ES,Pais_Modelo,Genero_ES,Age,Tenure,CreditScore,HasCrCard,IsActiveMember,Saldo_MXN,Salario_MXN,NumOfProducts,Prediccion_SVM,Dictamen_SVM,Probabilidad_Fuga_Pct,Distancia_Hiperplano,Zona_SVM,Capital_En_Riesgo_MXN,Fecha_Evaluacion
+NEW-001,Sofía Mendoza,México,Spain,Femenino,31,6,730,1,1,450000.0,980000.0,2,0,Cliente Estable (0),8.05,-0.788,Zona de Margen (Vector Soporte),0.0,2026-12-18 15:59
+NEW-002,Hans Weber,Alemania,Germany,Masculino,55,3,590,1,0,2650000.0,1450000.0,1,1,Riesgo de Fuga (1),87.25,2.1413,Riesgo Crítico Confirmado,2650000.0,2026-12-18 15:59
+NEW-003,Laura Castillo,España,Spain,Femenino,49,2,615,1,0,1950000.0,1100000.0,3,1,Riesgo de Fuga (1),87.72,2.1701,Riesgo Crítico Confirmado,1950000.0,2026-12-18 15:59
+NEW-004,Jean Moreau,Francia,France,Masculino,42,5,660,1,1,1600000.0,1250000.0,1,0,Cliente Estable (0),7.45,-0.8443,Zona de Margen (Vector Soporte),0.0,2026-12-18 15:59
+NEW-005,Clara Richter,Alemania,Germany,Femenino,58,1,540,0,0,3100000.0,1750000.0,4,1,Riesgo de Fuga (1),81.41,1.8418,Riesgo Crítico Confirmado,3100000.0,2026-12-18 15:59
