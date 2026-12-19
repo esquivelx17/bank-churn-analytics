@@ -3,13 +3,13 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML%20Pipeline-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![SQLite](https://img.shields.io/badge/SQLite-Analytics%20DB-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)](PENDIENTE_URL_STREAMLIT)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)](https://bank-churn-analytics-emilio.streamlit.app)
 [![Power BI](https://img.shields.io/badge/Power%20BI-7--Page%20Dashboard-F2C811?logo=powerbi&logoColor=black)](#dashboard-ejecutivo-en-power-bi)
 [![Pytest](https://img.shields.io/badge/Tests-Pytest%20Passing-16A34A?logo=pytest&logoColor=white)](tests/test_pipeline.py)
 
 Sistema **end-to-end de Ingeniería de Datos, Machine Learning y Business Intelligence** para predecir la fuga de clientes bancarios (*Customer Churn*) sobre **10,000 cuentas reales** (homologadas a MXN), cuantificar el capital expuesto y operar scoring en tiempo real tanto en web (**Streamlit**) como en **Power BI**.
 
-🔗 **App Web Interactiva en Vivo:** [Abrir Bank Churn Analytics en Streamlit](PENDIENTE_URL_STREAMLIT)
+🔗 **App Web Interactiva en Vivo:** [Abrir Bank Churn Analytics en Streamlit](https://bank-churn-analytics-emilio.streamlit.app)
 
 ---
 

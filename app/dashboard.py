@@ -187,15 +187,47 @@ FEATURE_LABELS_ES = {
 # ------------------------------------------------------------------------------
 # CARGA EN CACHÉ DE ARTEFACTOS Y BASE SQLITE
 # ------------------------------------------------------------------------------
-@st.cache_resource
+@st.cache_resource(show_spinner="Inicializando modelos ML v2...")
 def load_artifacts():
-    svm_model = joblib.load(MODELS_DIR / "svm_model.joblib")
-    rf_model = joblib.load(MODELS_DIR / "rf_model.joblib")
-    imputer = joblib.load(MODELS_DIR / "imputer.joblib")
-    encoder = joblib.load(MODELS_DIR / "encoder.joblib")
-    scaler = joblib.load(MODELS_DIR / "scaler.joblib")
     metadata = json.loads((MODELS_DIR / "model_metadata.json").read_text(encoding="utf-8"))
     summary = json.loads((REPORTS_DIR / "metrics_summary.json").read_text(encoding="utf-8"))
+    try:
+        svm_model = joblib.load(MODELS_DIR / "svm_model.joblib")
+        rf_model = joblib.load(MODELS_DIR / "rf_model.joblib")
+        imputer = joblib.load(MODELS_DIR / "imputer.joblib")
+        encoder = joblib.load(MODELS_DIR / "encoder.joblib")
+        scaler = joblib.load(MODELS_DIR / "scaler.joblib")
+    except Exception:
+        from sklearn.ensemble import RandomForestClassifier
+        from sklearn.svm import SVC
+        from src.preprocessing import prepare_data
+
+        v2 = prepare_data(RAW_DATA_PATH, save_clean_csv=False)
+
+        svm_model = SVC(
+            kernel="rbf",
+            C=1.0,
+            gamma="scale",
+            class_weight="balanced",
+            probability=True,
+            random_state=42,
+        )
+        svm_model.fit(v2["X_train"], v2["y_train"])
+
+        rf_model = RandomForestClassifier(
+            n_estimators=300,
+            max_depth=10,
+            min_samples_leaf=4,
+            class_weight="balanced_subsample",
+            random_state=42,
+            n_jobs=-1,
+        )
+        rf_model.fit(v2["X_train"], v2["y_train"])
+
+        imputer = v2["imputer"]
+        encoder = v2["encoder"]
+        scaler = v2["scaler"]
+
     return svm_model, rf_model, imputer, encoder, scaler, metadata, summary
 
 
